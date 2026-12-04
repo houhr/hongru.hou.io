@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="500" viewBox="0 0 299.999 500">
+  <style>
+    #edge { display: none }
+    #edge:target { display: inline }
+    #edge:target + use { display: none }
+  </style>
+  <defs>
+    <!-- The inner subpath of the Figma rim, in the same coordinate system. -->
+    <path id="aperture" d="M35.2646 42.2578C32.6017 39.5708 28 41.4777 28 45.2627V360.115L28.2041 363.039C30.3486 378.16 48.9276 385.571 60.9688 374.938L114.808 327.335L167.418 452.269C173.96 467.842 191.906 475.152 207.565 468.594C223.167 462.064 230.52 444.121 223.949 428.519L171.858 304.972L250.127 305.016C267.784 305.016 276.641 283.721 264.166 271.239L35.2646 42.2578Z" />
+    <clipPath id="inside"><use href="#aperture" /></clipPath>
+    <filter id="soften"><feGaussianBlur stdDeviation="4" /></filter>
+  </defs>
+  <g id="edge" clip-path="url(#inside)">
+    <use href="#aperture" fill="none" stroke="white" stroke-width="12" filter="url(#soften)" />
+  </g>
+  <use href="#aperture" fill="white" />
+</svg>
