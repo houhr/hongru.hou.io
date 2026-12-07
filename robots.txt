@@ -1,0 +1,60 @@
+# Search crawler policy for https://hongru.hou.io/
+# HTML pages may be crawled and indexed for their text.
+# Keep CSS and JavaScript crawlable so search engines can render the pages.
+# These rules are not access controls and do not guarantee de-indexing.
+
+User-agent: *
+
+# Original portfolio images and other image assets.
+Disallow: /images/
+Disallow: /*.jpg
+Disallow: /*.jpeg
+Disallow: /*.png
+Disallow: /*.gif
+Disallow: /*.svg
+Disallow: /*.webp
+Disallow: /*.avif
+Disallow: /*.apng
+Disallow: /*.bmp
+Disallow: /*.ico
+Disallow: /*.tif
+Disallow: /*.tiff
+Disallow: /*.heic
+Disallow: /*.heif
+
+# Downloadable documents, including the legacy resume PDF.
+Disallow: /*.pdf
+Disallow: /*.doc
+Disallow: /*.docx
+Disallow: /*.ppt
+Disallow: /*.pptx
+Disallow: /*.xls
+Disallow: /*.xlsx
+Disallow: /*.rtf
+Disallow: /*.odt
+Disallow: /*.epub
+Disallow: /*.ps
+
+# Audio and video files.
+Disallow: /*.mp3
+Disallow: /*.wav
+Disallow: /*.ogg
+Disallow: /*.m4a
+Disallow: /*.mp4
+Disallow: /*.mov
+Disallow: /*.webm
+Disallow: /*.m4v
+
+# Fonts, archives, and non-page resources.
+Disallow: /*.otf
+Disallow: /*.ttf
+Disallow: /*.woff
+Disallow: /*.woff2
+Disallow: /*.eot
+Disallow: /*.zip
+Disallow: /*.7z
+Disallow: /*.rar
+Disallow: /*.tar
+Disallow: /*.gz
+Disallow: /hou-assets/ZTQingYaTi-OFL.txt
+Disallow: /feed.xml
